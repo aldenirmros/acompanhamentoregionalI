@@ -4056,7 +4056,14 @@ function _ensureSeedUsersInDB(){
     {id:1777686429084,   username:'guilherme', password:'12345',      role:'supervisor', nome:'Guilherme Queiroz',regionalId:1001,        timeId:1777686429083,  color:'#059669'},
     {id:1777691424503,   username:'aline',     password:'12345',      role:'supervisor', nome:'Aline Ysline',     regionalId:1001,        timeId:1777691424502,  color:'#059669'},
     {id:1777691452228,   username:'kesse',     password:'12345',      role:'supervisor', nome:'Kesse Jhones',     regionalId:1001,        timeId:1777691452227,  color:'#059669'},
-    {id:1777691488522,   username:'anderson',  password:'12345',      role:'supervisor', nome:'Anderson Brito',   regionalId:1001,        timeId:1777691488521,  color:'#059669'};
+    {id:1777691488522,   username:'anderson',  password:'12345',      role:'supervisor', nome:'Anderson Brito',   regionalId:1001,        timeId:1777691488521,  color:'#059669'},
+    {id:1777691730218,   username:'dougllas',  password:'12345',      role:'regional',   nome:'Dougllas',         regionalId:1777691730216,timeId:null,          color:'#059669'},
+    {id:1777691730219,   username:'dougllas',  password:'12346',      role:'supervisor', nome:'Dougllas Vidal',   regionalId:1777691730216,timeId:1777691730217, color:'#059669'},
+    {id:1777691830006,   username:'pedro',     password:'123456',     role:'regional',   nome:'Pedro Lavor',      regionalId:1777691830004,timeId:null,          color:'#d97706'},
+    {id:1777691830007,   username:'pedro',     password:'12345',      role:'supervisor', nome:'Pedro Lavor',      regionalId:1777691830004,timeId:1777691830005, color:'#059669'},
+    {id:1777692514656,   username:'daniel',    password:'12345',      role:'gerente',    nome:'Daniel Fontes',    regionalId:null,        timeId:null,           color:'#7c3aed'},
+    {id:1777692561373,   username:'thiago',    password:'12345',      role:'gerente',    nome:'Thiago Correia',   regionalId:null,        timeId:null,           color:'#7c3aed'},
+  ];
   _SEED_USERS.forEach(su=>{
     // Verifica se o usuário já está em DB.users pelo ID OU tem username válido
     const existsById = DB.users.some(u=>String(u.id)===String(su.id));
